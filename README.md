@@ -17,7 +17,7 @@ The project covers:
 - Training and comparing a Decision Tree Classifier
 - Performance comparison between both models
 
-📝 **Full write-up:** [Read the Medium article](PASTE_YOUR_MEDIUM_ARTICLE_LINK_HERE)
+📝 **Full write-up:** [Read the Medium article](https://medium.com/@hasan.huraira704/e64ceed98768)
 
 ---
 
